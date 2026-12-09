@@ -6,7 +6,7 @@ ruby file: ".ruby-version"
 gem "rails", "~> 8.1.4", ">= 8.1.4.1"
 # SQLite locally, PostgreSQL in production (Heroku's disk is wiped on every restart)
 gem "sqlite3", ">= 2.1", group: %i[ development test ]
-gem "pg", "~> 1.5", group: :production
+gem "pg", "~> 1.7", group: :production
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
